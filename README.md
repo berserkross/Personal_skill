@@ -11,6 +11,7 @@ v0.5.0 · Windows · 2026-11-22
 | 已确认的工具用法与适用场景 | [SKILL.md](skills/personal-workstyle/SKILL.md) |
 | 首次公开配置快照 | [windows.json](snapshots/windows.json) |
 | 重新采集允许公开的字段 | [Export-PublicConfig.ps1](tools/Export-PublicConfig.ps1) |
+| 独立的只读 Windows 内存探针 | [MemoryGuard](tools/memory-guard/README.md) · [PowerShell 脚本](tools/memory-guard/MemoryGuard.ps1) |
 | 八款工具的迁移步骤、覆盖范围与更新方法 | [迁移与维护](MIGRATION.md) |
 
 本机导出快照需要 Python 3.11+ 和 PowerShell 7.3+。从仓库根目录运行：
